@@ -8,7 +8,7 @@ You enter the site, the chargers, the expected use and the quotes you received; 
 
 ## Pricing
 
-Free trial version, no account needed. Early access to further features by email.
+Free while in development, no account needed. Early access to further features by email.
 
 ## Links
 
