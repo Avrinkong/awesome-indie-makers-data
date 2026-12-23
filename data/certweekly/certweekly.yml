@@ -1,0 +1,9 @@
+name: "CertWeekly"
+description: "CertWeekly is a web app that turns a weekly timesheet CSV into the WH-347 certified payroll report for US public-works subcontractors, with prevailing-wage warnings and a free WH-347 form filler."
+source_url: "https://certweekly.com/"
+category: "Finance & Business"
+tags:
+  - "web-app"
+icon_url: "https://certweekly.com/apple-touch-icon.png"
+markdown: "## Overview\n\nCertWeekly is a small web app for one chore: the weekly certified payroll report on US public-works jobs. Trade subcontractors who fill the WH-347 by hand in a spreadsheet upload their timesheet CSV instead and get the finished report back.\n\n## Features\n\n- Timesheet CSV in, federal WH-347 PDF out, with the Statement of Compliance\n- California eCPR, New York XML and New Jersey Wage Hub files\n- Warns in plain English when someone is paid under the prevailing wage rate you entered\n- Free WH-347 form filler that works without an account\n\n## Pricing\n\nFirst report free. Paid plans from $39/month.\n\n## Links\n\n- Website: <https://certweekly.com/>\n- Free WH-347 filler: <https://certweekly.com/free-wh-347-form>\n\nLicense: Proprietary.\n"
+updated_at: "2026-12-23 08:29"
