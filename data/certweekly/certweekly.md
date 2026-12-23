@@ -1,6 +1,6 @@
 ## Overview
 
-CertWeekly is a small, solo-built web app for one chore: the weekly certified payroll report on US public-works jobs. Trade subcontractors who fill the WH-347 by hand in a spreadsheet upload their timesheet CSV instead and get the finished report back.
+CertWeekly is a small web app for one chore: the weekly certified payroll report on US public-works jobs. Trade subcontractors who fill the WH-347 by hand in a spreadsheet upload their timesheet CSV instead and get the finished report back.
 
 ## Features
 
