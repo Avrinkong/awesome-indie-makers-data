@@ -8,7 +8,7 @@ TrimGuard KDP is a browser-local PDF preflight and lossless interior repair util
 
 ## Pricing
 
-Freemium. Full-book preflight, the first 5 repaired interior pages as a lossless PDF, and the 300 DPI cover spine reference PNG template are free with no signup. Full-book interior passes cost $9.90 one-time for 3 books or $29 one-time for unlimited lifetime use (14-day full refund on unused credits).
+Freemium. Full-book preflight, the first 5 repaired interior pages as a lossless PDF, and the 300 DPI cover spine reference PNG template are free with no signup. Full-book interior passes cost $9.90 one-time for 3 books or $29 one-time for unlimited lifetime use (refund within 14 days if a paid export misses the target dimensions or margins).
 
 ## Links
 
