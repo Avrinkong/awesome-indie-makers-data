@@ -4,7 +4,7 @@ Səda Ads is a small self-serve ad network. Advertisers top up by card, pay only
 
 - Runs on: Web app (any modern browser), 17 interface languages
 - Maker: UltraTechAI OÜ, a small company in Tallinn, Estonia
-- The network is new; it does not promise a number of clicks
+- The network is new and says it has few paid campaigns so far; it does not promise a number of clicks
 
 ## Pricing
 
