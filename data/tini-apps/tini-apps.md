@@ -9,7 +9,7 @@ Tini Apps is a collection of small, single-purpose offline mobile apps built by 
 
 ## Pricing
 
-Free to download with no ads, no subscriptions, and no in-app purchases.
+Free to download, with no ads. Five apps (Acrefolio, CertOak, HullLedger, RigAtlas and ScaleRota) offer an optional Pro subscription; the others have no in-app purchases.
 
 ## Links
 
